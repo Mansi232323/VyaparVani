@@ -1,7 +1,4 @@
 # ✦ VYAPARVANI
-<p align="center">
-  <img src="docs/assets/vyaparvani-banner.png" alt="VyaparVani Banner" width="100%">
-</p>
 
 <h1 align="center">✦ VYAPARVANI</h1>
 
