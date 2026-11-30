@@ -1,4 +1,4 @@
-#PICH DECK 
+# PICH DECK 
 
 - *Explanation Video*
 - *PDF*
