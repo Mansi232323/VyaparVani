@@ -1,4 +1,4 @@
-# ✦ VYAPARVANI
+
 
 <h1 align="center">✦ VYAPARVANI</h1>
 
@@ -20,37 +20,7 @@
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License">
 </p>
 
-<p align="center">
-  <a href="https://github.com/Mansi232323/VyaparVani">Repository</a> •
-  <a href="#-application-gallery">Application Gallery</a> •
-  <a href="#-project-resources">Project Resources</a> •
-  <a href="#-getting-started">Get Started</a>
-</p>
 
----
-
-## ✦ TABLE OF CONTENTS
-
-- [01. The Vision](#-01-the-vision)
-- [02. Product Overview](#-02-product-overview)
-- [03. The Seven AI Agents](#-03-the-seven-ai-agents)
-- [04. Voice-to-Action Intelligence](#-04-voice-to-action-intelligence)
-- [05. System Architecture](#-05-system-architecture)
-- [06. Smart Sales & Billing](#-06-smart-sales--billing)
-- [07. Stock Intelligence](#-07-stock-intelligence)
-- [08. Udhaar & Financial Intelligence](#-08-udhaar--financial-intelligence)
-- [09. Offline-First Intelligence](#-09-offline-first-intelligence)
-- [10. Multi-Business Intelligence](#-10-multi-business-intelligence)
-- [11. Application Gallery](#-11-application-gallery)
-- [12. Technology Stack](#-12-technology-stack)
-- [13. Getting Started](#-13-getting-started)
-- [14. Deployment](#-14-deployment)
-- [15. Security & Data Reliability](#-15-security--data-reliability)
-- [16. Product Roadmap](#-16-product-roadmap)
-- [17. Contributing](#-17-contributing)
-- [18. Project Creator](#-18-project-creator)
-- [19. License](#-19-license)
-- [Project Resources](#-project-resources)
 
 ---
 
