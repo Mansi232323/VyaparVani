@@ -444,9 +444,6 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 
 ## 📸 VYAPARVANI — Platform Screenshots
 
-### 🔐 Authentication Page
-[![Authentication Page](Image/Authentication%20page.png)](Image/Authentication%20page.png)
-
 ### 🤖 AI Workspace
 [![AI Workspace](Image/AI%20Workspace.png)](Image/AI%20Workspace.png)
 
@@ -487,7 +484,7 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 [![Multi Business Workspace](Image/Multi%20Business%20workspace.png)](Image/Multi%20Business%20workspace.png)
 
 ### 🔄 Offline Synchronization
-[![Offline Synchronization](Image/Offline%20Synchronization.png)](Image/Offline%20Synchronization.png)
+[![Offline Synchronization](Image/Offline%20Synchronication.png)](Image/Offline%20Synchronization.png)
 
 ### 🌍 Platform Overview
 [![Platform Overview](Image/Platform%20overview.png)](Image/Platform%20overview.png)
