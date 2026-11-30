@@ -443,45 +443,45 @@ VyaparVani includes three pre-seeded demo business environments to demonstrate d
 A visual walkthrough of the platform, interfaces, AI capabilities and business intelligence modules.
 
 
-![AI Workspace](Image/AI%20Workspace.png)
+[![AI Workspace](Image/AI%20Workspace.png)](Image/AI%20Workspace.png)
 
-![Authentication](Image/Authentication%20page.png)
+[![Authentication](Image/Authentication%20page.png)](Image/Authentication%20page.png)
 
-![Billing](Image/Billing.png)
+[![Billing](Image/Billing.png)](Image/Billing.png)
 
-![Business Analytics](Image/Business%20Analytics.png)
+[![Business Analytics](Image/Business%20Analytics.png)](Image/Business%20Analytics.png)
 
-![Business Copilot](Image/Business%20Copilot.png)
+[![Business Copilot](Image/Business%20Copilot.png)](Image/Business%20Copilot.png)
 
-![Business Onboarding](Image/Business%20onboarding.png)
+[![Business Onboarding](Image/Business%20onboarding.png)](Image/Business%20onboarding.png)
 
-![Complete Experience](Image/Complete%20Experience.png)
+[![Complete Experience](Image/Complete%20Experience.png)](Image/Complete%20Experience.png)
 
-![Customer Intelligence](Image/Customer%20intelligence.png)
+[![Customer Intelligence](Image/Customer%20intelligence.png)](Image/Customer%20intelligence.png)
 
-![Expense Management](Image/Expense%20Management.png)
+[![Expense Management](Image/Expense%20Management.png)](Image/Expense%20Management.png)
 
-![Financial Dashboard](Image/Financial%20Dashboard.png)
+[![Financial Dashboard](Image/Financial%20Dashboard.png)](Image/Financial%20Dashboard.png)
 
-![Inventory Dashboard](Image/Inventory%20Dashboard.png)
+[![Inventory Dashboard](Image/Inventory%20Dashboard.png)](Image/Inventory%20Dashboard.png)
 
-![Landing Page](Image/Landing%20page.png)
+[![Landing Page](Image/Landing%20page.png)](Image/Landing%20page.png)
 
-![Main Dashboard](Image/Main%20Dashboard.png)
+[![Main Dashboard](Image/Main%20Dashboard.png)](Image/Main%20Dashboard.png)
 
-![Multi Business Workspace](Image/Multi%20Business%20workspace.png)
+[![Multi Business Workspace](Image/Multi%20Business%20workspace.png)](Image/Multi%20Business%20workspace.png)
 
-![Offline Synchronization](Image/Offline%20Synchronization.png)
+[![Offline Synchronization](Image/Offline%20Synchronization.png)](Image/Offline%20Synchronization.png)
 
-![Platform Overview](Image/Platform%20overview.png)
+[![Platform Overview](Image/Platform%20overview.png)](Image/Platform%20overview.png)
 
-![Sales Management](Image/Sales%20Management.png)
+[![Sales Management](Image/Sales%20Management.png)](Image/Sales%20Management.png)
 
-![Stock Intelligence](Image/Stock%20Intelligence.png)
+[![Stock Intelligence](Image/Stock%20Intelligence.png)](Image/Stock%20Intelligence.png)
 
-![Udhaar Management](Image/Udhaar%20Management.png)
+[![Udhaar Management](Image/Udhaar%20Management.png)](Image/Udhaar%20Management.png)
 
-![Voice Assistant](Image/Voice%20Assistant.png)
+
 ---
 
 ## ✦ TECHNOLOGY STACK
