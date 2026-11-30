@@ -24,7 +24,7 @@
 
 ---
 
-## ✦ 01. THE VISION
+##  THE VISION
 
 ### Small Businesses Deserve Technology That Understands Them.
 
