@@ -446,43 +446,45 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 
 ### Product Experience
 
-| Platform Overview | Landing Page |
-|---|---|
-| ![Platform Overview](docs/screenshots/01-platform-overview.png) | ![Landing Page](docs/screenshots/02-landing-page.png) |
+![AI Workspace](Image/AI%20Workspace.png)
 
-| Authentication | Business Onboarding |
-|---|---|
-| ![Authentication](docs/screenshots/03-authentication.png) | ![Business Onboarding](docs/screenshots/04-business-onboarding.png) |
+![Authentication](Image/Authentication%20page.png)
 
-### Voice & AI Workforce
+![Billing](Image/Billing.png)
 
-| Main Dashboard | Voice Assistant |
-|---|---|
-| ![Dashboard](docs/screenshots/05-main-dashboard.png) | ![Voice Assistant](docs/screenshots/06-voice-assistant.png) |
+![Business Analytics](Image/Business%20Analytics.png)
 
-| AI Workforce | Business Copilot |
-|---|---|
-| ![AI Workforce](docs/screenshots/07-ai-workforce.png) | ![Business Copilot](docs/screenshots/08-business-copilot.png) |
+![Business Copilot](Image/Business%20Copilot.png)
 
-### Sales & Customer Management
+![Business Onboarding](Image/Business%20onboarding.png)
 
-| Sales Management | Billing & Invoices |
-|---|---|
-| ![Sales Management](docs/screenshots/09-sales-management.png) | ![Billing](docs/screenshots/10-billing-invoices.png) |
+![Complete Experience](Image/Complete%20Experience.png)
 
-| Udhaar Management | Customer Intelligence |
-|---|---|
-| ![Udhaar](docs/screenshots/11-udhaar-management.png) | ![Customer Intelligence](docs/screenshots/12-customer-intelligence.png) |
+![Customer Intelligence](Image/Customer%20intelligence.png)
 
-### Inventory & Financial Intelligence
+![Expense Management](Image/Expense%20Management.png)
 
-| Inventory Dashboard | Stock Intelligence |
-|---|---|
-| ![Inventory Dashboard](docs/screenshots/13-inventory-dashboard.png) | ![Stock Intelligence](docs/screenshots/14-stock-intelligence.png) |
+![Financial Dashboard](Image/Financial%20Dashboard.png)
 
-| Financial Dashboard | Expense Management |
-|---|---|
-| ![Financial Dashboard](docs/screenshots/15-financial-dashboard.png) | ![Expense Management](docs/screenshots/16-expense-management.png) |
+![Inventory Dashboard](Image/Inventory%20Dashboard.png)
+
+![Landing Page](Image/Landing%20page.png)
+
+![Main Dashboard](Image/Main%20Dashboard.png)
+
+![Multi Business Workspace](Image/Multi%20Business%20workspace.png)
+
+![Offline Synchronization](Image/Offline%20Synchronization.png)
+
+![Platform Overview](Image/Platform%20overview.png)
+
+![Sales Management](Image/Sales%20Management.png)
+
+![Stock Intelligence](Image/Stock%20Intelligence.png)
+
+![Udhaar Management](Image/Udhaar%20Management.png)
+
+![Voice Assistant](Image/Voice%20Assistant.png)
 
 ### Advanced Business Experience
 
