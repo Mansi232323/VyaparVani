@@ -28,7 +28,7 @@
 
 
 <p align="center">
-  <a href="https://mansi232323.github.io/VyaparVani/docs/#/app">
+  <a href="https://mansi232323.github.io/VyaparVani/docs/#/overview">
     <strong>LIVE WEBSITE →</strong>
   </a>
 </p>
