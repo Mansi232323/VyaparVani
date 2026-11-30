@@ -19,6 +19,28 @@
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License">
 </p>
 
+
+---
+
+## ✦ PROJECT LINKS
+
+### Explore VyaparVani
+
+
+
+<p align="center">
+  <a href="YOUR_WEB">
+    <strong>LIVE WEBSITE →</strong>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/0rYbgMRhd6Y?si=JBBDYU5RauNv3I4g">
+    <strong>WATCH YOUTUBE DEMO →</strong>
+  </a>
+</p>
+
+---
 ---
 
 ## ✦ THE VISION
@@ -626,31 +648,8 @@ To contribute:
 4. Run relevant tests.
 5. Submit a pull request.
 
----
 
-## ✦ PROJECT LINKS
 
-### Explore VyaparVani
-
-<p align="center">
-  <a href="https://github.com/Mansi232323/VyaparVani">
-    <strong>GitHub Repository</strong>
-  </a>
-</p>
-
-<p align="center">
-  <a href="YOUR_WEBSITE_URL">
-    <strong>LIVE WEBSITE →</strong>
-  </a>
-</p>
-
-<p align="center">
-  <a href="YOUR_YOUTUBE_VIDEO_URL">
-    <strong>WATCH YOUTUBE DEMO →</strong>
-  </a>
-</p>
-
-> Replace `YOUR_WEBSITE_URL` and `YOUR_YOUTUBE_VIDEO_URL` with your actual links.
 
 ---
 
