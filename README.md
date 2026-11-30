@@ -442,44 +442,67 @@ VyaparVani includes three pre-seeded demo business environments to demonstrate d
 
 A visual walkthrough of the platform, interfaces, AI capabilities and business intelligence modules.
 
+## 📸 VYAPARVANI — Platform Screenshots
 
+### 🔐 Authentication Page
+[![Authentication Page](Image/Authentication%20page.png)](Image/Authentication%20page.png)
+
+### 🤖 AI Workspace
 [![AI Workspace](Image/AI%20Workspace.png)](Image/AI%20Workspace.png)
 
+### 💳 Billing
 [![Billing](Image/Billing.png)](Image/Billing.png)
 
+### 📊 Business Analytics
 [![Business Analytics](Image/Business%20Analytics.png)](Image/Business%20Analytics.png)
 
+### 🤖 Business Copilot
 [![Business Copilot](Image/Business%20Copilot.png)](Image/Business%20Copilot.png)
 
+### 🏢 Business Onboarding
 [![Business Onboarding](Image/Business%20onboarding.png)](Image/Business%20onboarding.png)
 
+### ✨ Complete Experience
 [![Complete Experience](Image/Complete%20Experience.png)](Image/Complete%20Experience.png)
 
+### 👥 Customer Intelligence
 [![Customer Intelligence](Image/Customer%20intelligence.png)](Image/Customer%20intelligence.png)
 
+### 💰 Expense Management
 [![Expense Management](Image/Expense%20Management.png)](Image/Expense%20Management.png)
 
+### 📈 Financial Dashboard
 [![Financial Dashboard](Image/Financial%20Dashboard.png)](Image/Financial%20Dashboard.png)
 
+### 📦 Inventory Dashboard
 [![Inventory Dashboard](Image/Inventory%20Dashboard.png)](Image/Inventory%20Dashboard.png)
 
+### 🚀 Landing Page
 [![Landing Page](Image/Landing%20page.png)](Image/Landing%20page.png)
 
+### 🖥️ Main Dashboard
 [![Main Dashboard](Image/Main%20Dashboard.png)](Image/Main%20Dashboard.png)
 
+### 🏬 Multi Business Workspace
 [![Multi Business Workspace](Image/Multi%20Business%20workspace.png)](Image/Multi%20Business%20workspace.png)
 
+### 🔄 Offline Synchronization
 [![Offline Synchronization](Image/Offline%20Synchronization.png)](Image/Offline%20Synchronization.png)
 
+### 🌍 Platform Overview
 [![Platform Overview](Image/Platform%20overview.png)](Image/Platform%20overview.png)
 
+### 🛒 Sales Management
 [![Sales Management](Image/Sales%20Management.png)](Image/Sales%20Management.png)
 
+### 📊 Stock Intelligence
 [![Stock Intelligence](Image/Stock%20Intelligence.png)](Image/Stock%20Intelligence.png)
 
+### 🤝 Udhaar Management
 [![Udhaar Management](Image/Udhaar%20Management.png)](Image/Udhaar%20Management.png)
 
-
+### 🎙️ Voice Assistant
+[![Voice Assistant](Image/Voice%20Assistant.png)](Image/Voice%20Assistant.png)
 ---
 
 ## ✦ TECHNOLOGY STACK
