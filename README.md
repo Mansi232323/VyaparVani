@@ -1,4 +1,4 @@
-# ✨ VyaparVani
+# ✦ VYAPARVANI
 ### Your Business. Your Voice. Your AI Workforce.
 
 <p align="center">
@@ -8,425 +8,463 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Powered-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Voice-First-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-7-16A34A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Language-Multilingual-F59E0B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Offline-First-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Powered-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Voice-First-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Agents-7-16A34A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Multilingual-Enabled-F59E0B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Offline-First-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mansi232323/VyaparVani">GitHub Repository</a> •
-  <a href="https://mansi232323.github.io/VyaparVani/">Frontend Preview</a> •
+  <a href="https://github.com/Mansi232323/VyaparVani">Repository</a> •
+  <a href="https://mansi232323.github.io/VyaparVani/">Live Preview</a> •
   <a href="DEMO_SCRIPT.md">Demo Script</a> •
   <a href="PITCH_DECK_CONTENT.md">Pitch Deck</a>
 </p>
 
 ---
 
-## 🚀 01. The Vision
+## ✦ 01. THE VISION
 
-Small businesses don't need another complicated dashboard. They need an intelligent business partner that understands their language, remembers their operations, and helps them make better decisions.
+**Small businesses deserve technology that understands them.**
 
-**VyaparVani transforms everyday business conversations into actionable business operations.**
+Running a business shouldn't require navigating complicated software, maintaining endless spreadsheets, or manually recording every transaction.
 
-From recording sales and managing customer credit to monitoring stock, calculating profit, tracking expenses, and understanding business performance, everything begins with a simple voice command.
+VyaparVani reimagines business management through natural conversation.
 
-Instead of navigating endless menus, business owners can simply speak.
+It transforms everyday voice and text commands into intelligent business operations through seven specialized AI agents, connected business intelligence, transaction-safe workflows, and offline-first capabilities.
 
-**One business. Seven AI agents. One intelligent operating system.**
+From recording a sale to tracking customer credit, monitoring inventory, calculating profit, managing expenses, and understanding business performance — everything comes together in one intelligent workspace.
 
-### The Problem We Solve
+**One Business. Seven AI Agents. One Intelligent Ecosystem.**
 
-| Traditional Business Management | VyaparVani |
+### The Problem → The Transformation
+
+| Traditional Operations | VyaparVani Intelligence |
 |---|---|
-| Manual sales recording | Voice-assisted sales entry |
-| Paper-based Udhar registers | Digital customer credit ledger |
-| Guesswork in inventory | Inventory intelligence and reorder predictions |
-| Manual profit calculations | Automated financial calculations |
+| Manual sales registers | Smart sales management |
+| Paper-based Udhar records | Digital credit intelligence |
+| Guesswork in stock management | Inventory intelligence |
+| Manual profit calculations | Financial intelligence |
 | Disconnected customer records | Customer intelligence |
-| Complex software interfaces | Natural-language interaction |
-| Internet-dependent workflows | Offline queuing and synchronization |
+| Complex software navigation | Voice-first interaction |
+| Internet-dependent operations | Offline-first queuing |
 
 ---
 
-## 🎯 02. Product at a Glance
+## ✦ 02. PRODUCT OVERVIEW
 
 <p align="center">
   <img src="docs/screenshots/01-platform-overview.png" width="90%" alt="VyaparVani Platform Overview"/>
 </p>
 
-| Capability | Description |
+### Core Capabilities
+
+| Module | Capabilities |
 |---|---|
-| Voice-First Interface | Natural-language business commands |
-| Multilingual Interaction | Hindi, Hinglish, English and regional-language support |
+| Voice Intelligence | Speech recognition, multilingual NLU, voice responses |
 | AI Workforce | Seven specialized AI agents |
-| Smart Billing | Cash, UPI, card and credit split payments |
-| Udhar Intelligence | Credit balances, repayments and anomaly checks |
+| Smart Billing | Split payments, invoices and sales recording |
+| Udhar Management | Credit ledger, repayments and anomaly checks |
 | Stock Intelligence | Inventory tracking and reorder predictions |
-| Financial Intelligence | Profit, expenses and budget calculations |
-| Customer Intelligence | Customer segmentation and reminder workflows |
-| Business Copilot | Data-grounded business insights |
-| Offline Reliability | Local queuing and idempotent synchronization |
-| Multi-Business Support | Demo businesses and custom onboarding |
+| Finance Intelligence | Profit calculations, expenses and budget checks |
+| Customer Intelligence | Segmentation, reminders and supplier PO drafts |
+| Business Copilot | Multi-agent orchestration and business insights |
+| Offline Engine | Local queuing and idempotent synchronization |
+| Business Onboarding | Multiple business profiles and custom onboarding |
 
 ---
 
-## 🧠 03. The Seven-Agent AI Workforce
+## ✦ 03. THE VYAPARVANI AI WORKFORCE
 
-VyaparVani is designed around seven specialized agents, each responsible for a different business function.
+### One Central Intelligence. Seven Specialized Agents.
+
+VyaparVani acts as the central business intelligence ecosystem, connecting seven specialized agents that work across different operational domains.
 
 ```mermaid
-flowchart TB
-    U(["Business Owner"])
-    V["VANI VOICE AGENT<br/>Multilingual Understanding"]
-    O["AI WORKFORCE ORCHESTRATOR"]
+flowchart LR
+    subgraph INPUT["VOICE INTELLIGENCE"]
+        direction TB
+        A["01 · Vani Voice Agent"]
+        B["02 · Vyapar Sales Agent"]
+        C["03 · Udhar Credit Agent"]
+    end
 
-    U --> V
-    V --> O
+    CORE(["✦ VYAPARVANI<br/>Your Business. Your Voice.<br/>Your AI Workforce."])
 
-    O --> A1["01 · Sales Agent"]
-    O --> A2["02 · Udhar Credit Agent"]
-    O --> A3["03 · Stock Intelligence Agent"]
-    O --> A4["04 · Finance Intelligence Agent"]
-    O --> A5["05 · Customer Relationship Agent"]
-    O --> A6["06 · Business Strategy Agent"]
+    subgraph BUSINESS["BUSINESS INTELLIGENCE"]
+        direction TB
+        D["04 · Stock Intelligence"]
+        E["05 · Finance Intelligence"]
+        F["06 · Customer Relations"]
+        G["07 · Business Strategy"]
+    end
 
-    O --> A7["07 · Voice Agent Services"]
+    A <--> CORE
+    B <--> CORE
+    C <--> CORE
+    CORE <--> D
+    CORE <--> E
+    CORE <--> F
+    CORE <--> G
 
-    A1 --> D[("Business Data")]
-    A2 --> D
-    A3 --> D
-    A4 --> D
-    A5 --> D
-    A6 --> D
-    A7 --> D
-
-    D --> R["Business Insights & Actions"]
-
-    style U fill:#172554,color:#fff
-    style O fill:#6D28D9,color:#fff
-    style D fill:#0F766E,color:#fff
-    style R fill:#14532D,color:#fff
+    style CORE fill:#5B21B6,stroke:#C4B5FD,stroke-width:4px,color:#FFFFFF
+    style INPUT fill:#111827,stroke:#475569,color:#E2E8F0
+    style BUSINESS fill:#111827,stroke:#475569,color:#E2E8F0
+    style A fill:#164E63,color:#FFFFFF,stroke:#22D3EE
+    style B fill:#164E63,color:#FFFFFF,stroke:#22D3EE
+    style C fill:#164E63,color:#FFFFFF,stroke:#22D3EE
+    style D fill:#134E4A,color:#FFFFFF,stroke:#2DD4BF
+    style E fill:#134E4A,color:#FFFFFF,stroke:#2DD4BF
+    style F fill:#134E4A,color:#FFFFFF,stroke:#2DD4BF
+    style G fill:#134E4A,color:#FFFFFF,stroke:#2DD4BF
 ```
 
-### Agent Responsibilities
+### Meet the Seven Agents
 
-| Agent | Intelligence | Responsibilities |
+| Agent | Intelligence Domain | Responsibilities |
 |---|---|---|
 | 🎙️ Vani Voice Agent | Language Intelligence | Multilingual NLU, entity extraction and TTS |
-| 💰 Vyapar Sales Agent | Transaction Intelligence | Billing, split payments and invoices |
+| 💰 Vyapar Sales Agent | Sales Intelligence | Billing, split payments and invoices |
 | 📒 Udhar Credit Agent | Credit Intelligence | Customer ledgers, repayments and anomaly checks |
-| 📦 Stock Intelligence Agent | Inventory Intelligence | Stock tracking and reorder prediction |
+| 📦 Stock Intelligence Agent | Inventory Intelligence | Stock tracking and reorder predictions |
 | 📊 Finance Intelligence Agent | Financial Intelligence | Profit calculations, expenses and budget checks |
 | 🤝 Customer Relationship Agent | Customer Intelligence | Segmentation, WhatsApp reminders and supplier PO drafts |
-| 🧠 Business Strategy Agent | Strategic Intelligence | Agent orchestration and data-grounded business Copilot |
+| 🧠 Business Strategy Agent | Strategic Intelligence | Multi-agent orchestration and data-grounded Copilot |
 
-**The objective:** Each agent focuses on a specialized business responsibility while contributing to one connected business intelligence ecosystem.
+### Agent Design Philosophy
 
----
-
-## 🎤 04. Voice-to-Action Intelligence Pipeline
-
-Voice is not just an additional input method. It is the primary interaction model.
-
-```mermaid
-flowchart TD
-    A(["Business Owner Speaks"])
-    B["Voice Capture"]
-    C["Speech Recognition<br/>Web Speech API"]
-    D["Multilingual NLU"]
-    E["Intent Detection"]
-    F["Entity Extraction"]
-    G["AI Agent Selection"]
-    H["Business Rule Validation"]
-    I{"Financial Write?"}
-    J["Display Action Preview"]
-    K{"User Confirms?"}
-    L["Execute Transaction"]
-    M["Update Business Records"]
-    N["Generate Spoken Response"]
-    X["Cancel / Edit Action"]
-
-    A --> B --> C --> D --> E --> F --> G --> H --> I
-    I -->|Yes| J --> K
-    K -->|Yes| L
-    K -->|No| X
-    I -->|No| L
-    L --> M --> N
-    X --> N
-
-    style A fill:#172554,color:#fff
-    style G fill:#6D28D9,color:#fff
-    style I fill:#D97706,color:#fff
-    style K fill:#D97706,color:#fff
-    style L fill:#047857,color:#fff
-    style X fill:#991B1B,color:#fff
-```
-
-### Interaction Modes
-
-- **Voice Mode:** Speak business commands naturally.
-- **Text Mode:** Enter commands using the text interface.
-- **Spoken Responses:** Receive spoken feedback through text-to-speech.
-- **Confirmation Layer:** Review financial actions before saving.
-- **Visual Feedback:** Follow voice activity through waveform visualization.
+- Specialized responsibilities.
+- Shared business context.
+- Validated business operations.
+- Connected intelligence.
+- Action-oriented responses.
 
 ---
 
-## 🏗️ 05. System Architecture
+## ✦ 04. VOICE-TO-ACTION INTELLIGENCE
+
+### Speak. Understand. Execute.
+
+Voice is the primary interaction model of VyaparVani.
+
+Business owners can communicate naturally in Hindi, Hinglish, English, or supported regional languages, with text command fallback.
 
 ```mermaid
 flowchart TB
-    subgraph CLIENT["PRESENTATION LAYER"]
-        UI["VyaparVani Web Application"]
-        VC["Voice Interface"]
-        TC["Text Command Interface"]
-        DB["Business Dashboard"]
+    A(["BUSINESS OWNER"])
+    B["VOICE / TEXT"]
+    C["SPEECH RECOGNITION"]
+    D["MULTILINGUAL NLU"]
+
+    CORE(["✦ VYAPARVANI<br/>Your Business. Your Voice.<br/>Your AI Workforce."])
+
+    E["INTENT DETECTION"]
+    F["ENTITY EXTRACTION"]
+    G["AGENT ROUTING"]
+    H["RULE VALIDATION"]
+    I{"CONFIRMATION"}
+    J["SECURE EXECUTION"]
+    K["BUSINESS RESPONSE"]
+
+    A --> B --> C --> D --> CORE
+    CORE --> E --> F --> G --> H --> I
+    I -->|APPROVED| J --> K
+    I -->|REVISE| B
+
+    style CORE fill:#5B21B6,stroke:#C4B5FD,stroke-width:4px,color:#FFFFFF
+    style I fill:#92400E,color:#FFFFFF
+    style J fill:#065F46,color:#FFFFFF
+    style K fill:#134E4A,color:#FFFFFF
+```
+
+### Interaction Experience
+
+- **Voice Mode:** Natural spoken business commands.
+- **Text Mode:** Manual command entry.
+- **Speech Recognition:** Web Speech API.
+- **Language Intelligence:** Intent and entity extraction.
+- **Voice Responses:** Text-to-speech feedback.
+- **Visual Feedback:** Acoustic waveform visualization.
+- **Financial Safety:** Confirmation before financial writes.
+
+---
+
+## ✦ 05. SYSTEM ARCHITECTURE
+
+### A Connected Business Intelligence Ecosystem
+
+```mermaid
+flowchart TB
+    subgraph EXPERIENCE["01 · EXPERIENCE LAYER"]
+        A["React Web Interface"]
+        B["Voice Interface"]
+        C["Text Interface"]
+        D["Business Dashboard"]
     end
 
-    subgraph INTELLIGENCE["INTELLIGENCE LAYER"]
-        NLU["Multilingual NLU"]
-        ORCH["Agent Orchestration"]
-        AGENTS["Seven Specialized Agents"]
-        GEM["Optional Gemini Enhancement"]
+    CORE(["✦ VYAPARVANI<br/>Your Business. Your Voice.<br/>Your AI Workforce."])
+
+    subgraph INTELLIGENCE["02 · INTELLIGENCE LAYER"]
+        E["Multilingual NLU"]
+        F["Agent Orchestration"]
+        G["Seven AI Agents"]
+        H["Optional Gemini Enhancement"]
     end
 
-    subgraph SERVER["APPLICATION LAYER"]
-        API["Express API"]
-        AUTH["Authentication & Isolation"]
-        RULES["Business Rules"]
-        QUEUE["Offline Queue & Sync"]
+    subgraph APPLICATION["03 · APPLICATION LAYER"]
+        I["Express API"]
+        J["Authentication & Isolation"]
+        K["Business Rule Engine"]
+        L["Offline Sync Engine"]
     end
 
-    subgraph DATA["DATA LAYER"]
-        SQLITE[("SQLite Database")]
-        LEDGER["Sales & Credit Records"]
-        STOCK["Inventory Records"]
-        FIN["Finance & Expenses"]
-        CUSTOMER["Customer Records"]
+    subgraph DATA["04 · DATA LAYER"]
+        M[("SQLite Database")]
+        N["Sales & Credit"]
+        O["Inventory"]
+        P["Finance & Expenses"]
+        Q["Customer Records"]
     end
 
-    UI --> VC
-    UI --> TC
-    UI --> DB
+    A --> CORE
+    B --> CORE
+    C --> CORE
+    D --> CORE
 
-    VC --> NLU
-    TC --> NLU
-    NLU --> ORCH
-    ORCH --> AGENTS
-    ORCH -.-> GEM
+    CORE --> E --> F --> G
+    G -.-> H
+    G --> I --> J --> K --> L --> M
 
-    AGENTS --> API
-    API --> AUTH
-    AUTH --> RULES
-    RULES --> QUEUE
-    QUEUE --> SQLITE
+    M --> N
+    M --> O
+    M --> P
+    M --> Q
 
-    SQLITE --> LEDGER
-    SQLITE --> STOCK
-    SQLITE --> FIN
-    SQLITE --> CUSTOMER
-
-    style CLIENT fill:#172554,color:#fff
-    style INTELLIGENCE fill:#4C1D95,color:#fff
-    style SERVER fill:#164E63,color:#fff
-    style DATA fill:#14532D,color:#fff
+    style CORE fill:#5B21B6,stroke:#C4B5FD,stroke-width:4px,color:#FFFFFF
+    style EXPERIENCE fill:#172554,color:#FFFFFF
+    style INTELLIGENCE fill:#3B0764,color:#FFFFFF
+    style APPLICATION fill:#164E63,color:#FFFFFF
+    style DATA fill:#134E4A,color:#FFFFFF
+    style M fill:#0F766E,color:#FFFFFF
 ```
 
 ### Architecture Principles
 
-1. Modular agent responsibilities.
+1. Modular agent architecture.
 2. Server-side business logic.
 3. Persistent SQLite storage.
 4. Transaction-safe business operations.
-5. Offline-first queuing.
+5. Offline-first reliability.
 6. Idempotent synchronization.
-7. Optional server-side Gemini enhancement.
-8. Confirmation before financial writes.
+7. Optional Gemini integration.
+8. Confirm-before-save financial safety.
 
 ---
 
-## 💳 06. Smart Sales & Billing Workflow
+## ✦ 06. SMART SALES & BILLING
+
+### Every Sale. One Intelligent Workflow.
 
 ```mermaid
-flowchart TD
-    A["New Customer Sale"]
-    B["Add Products"]
-    C["Calculate Total"]
-    D["Select Payment Methods"]
-    E["Cash / UPI / Card / Credit"]
-    F["Validate Split Amounts"]
-    G{"Amounts Valid?"}
-    H["Review Invoice"]
-    I{"Confirm Sale?"}
-    J["Save Transaction"]
-    K["Update Inventory"]
-    L["Update Credit Ledger"]
-    M["Generate Invoice"]
-    N["Transaction Complete"]
-    X["Edit Payment Details"]
+flowchart TB
+    A["NEW SALE"]
+    B["PRODUCT SELECTION"]
+    C["BILL CALCULATION"]
+    D["PAYMENT ALLOCATION"]
+    E["CASH · UPI · CARD · CREDIT"]
+    F["PAYMENT VALIDATION"]
+    G{"APPROVAL"}
+    H["TRANSACTION SAVE"]
+    I["INVENTORY UPDATE"]
+    J["CREDIT LEDGER UPDATE"]
+    K["INVOICE GENERATION"]
+    L(["SALE COMPLETED"])
 
     A --> B --> C --> D --> E --> F --> G
-    G -->|No| X --> D
-    G -->|Yes| H --> I
-    I -->|Yes| J
-    I -->|No| X
-    J --> K
+    G -->|APPROVED| H
+    G -->|REVISE| D
+    H --> I
+    H --> J
+    H --> K
+    I --> L
     J --> L
-    J --> M
-    K --> N
-    L --> N
-    M --> N
+    K --> L
 
-    style J fill:#047857,color:#fff
-    style N fill:#14532D,color:#fff
+    style G fill:#92400E,color:#FFFFFF
+    style H fill:#065F46,color:#FFFFFF
+    style L fill:#14532D,color:#FFFFFF
 ```
 
-**Key capabilities**
+### Key Capabilities
 
-- Multiple payment methods in a single transaction.
-- Cash, UPI, card and credit payment allocation.
+- Multi-product sales.
+- Cash, UPI, card and credit payments.
 - Split-payment validation.
 - Invoice generation.
-- Inventory and credit ledger updates.
+- Inventory updates.
+- Customer credit ledger integration.
 
 ---
 
-## 📦 07. Inventory Intelligence
+## ✦ 07. STOCK INTELLIGENCE
+
+### From Inventory Records to Reorder Insights.
 
 ```mermaid
-flowchart TD
-    A["Inventory Records"]
-    B["Sales History"]
-    C["Stock Movement Analysis"]
-    D["Calculate Sales Velocity"]
-    E["Estimate Reorder Requirement"]
-    F["Identify Low-Stock Products"]
-    G["Generate Inventory Insights"]
-    H["Reorder Recommendation"]
-    I["Supplier PO Draft"]
+flowchart TB
+    A["INVENTORY DATA"]
+    B["SALES HISTORY"]
+    C["STOCK MOVEMENT"]
+    D["SALES VELOCITY"]
+    E["REORDER ANALYSIS"]
+    F{"LOW STOCK?"}
+    G["STOCK ALERT"]
+    H["REORDER RECOMMENDATION"]
+    I["SUPPLIER PO DRAFT"]
 
     A --> C
     B --> C
-    C --> D --> E --> F --> G
-    G --> H --> I
+    C --> D --> E --> F
+    F -->|YES| G --> H --> I
+    F -->|NO| H
 
-    style D fill:#6D28D9,color:#fff
-    style H fill:#047857,color:#fff
+    style D fill:#5B21B6,color:#FFFFFF
+    style H fill:#065F46,color:#FFFFFF
 ```
 
-Inventory intelligence helps business owners understand:
+### Inventory Intelligence Features
 
-- Current stock availability.
-- Product movement.
-- Sales velocity.
-- Low-stock conditions.
+- Current stock tracking.
+- Product movement analysis.
+- Sales velocity calculations.
+- Low-stock identification.
 - Reorder recommendations.
 - Supplier purchase-order drafts.
 
 ---
 
-## 💰 08. Udhar & Financial Intelligence
+## ✦ 08. UDHAAR & FINANCIAL INTELLIGENCE
+
+### Complete Business Financial Visibility.
 
 ```mermaid
 flowchart TB
-    A["Business Transactions"]
-    B["Credit Sales"]
-    C["Customer Repayments"]
-    D["Expense Records"]
+    A["BUSINESS TRANSACTIONS"]
+    B["CREDIT SALES"]
+    C["CUSTOMER REPAYMENTS"]
+    D["EXPENSE RECORDS"]
 
-    B --> E["Customer Credit Ledger"]
+    E["CUSTOMER CREDIT LEDGER"]
+    F["OUTSTANDING BALANCE"]
+    G["REPAYMENT HISTORY"]
+    H["ANOMALY CHECKS"]
+
+    CORE(["✦ VYAPARVANI<br/>Financial Intelligence"])
+
+    I["REVENUE ANALYSIS"]
+    J["EXPENSE ANALYSIS"]
+    K["PROFIT CALCULATION"]
+    L["BUDGET VALIDATION"]
+    M(["BUSINESS INSIGHTS"])
+
+    B --> E
     C --> E
-    E --> F["Outstanding Balance"]
-    E --> G["Repayment History"]
-    E --> H["Anomaly Checks"]
+    E --> F
+    E --> G
+    E --> H
 
-    A --> I["Financial Intelligence"]
-    D --> I
-    I --> J["Revenue & Expense Analysis"]
-    J --> K["Profit Calculation"]
-    K --> L["Budget Checks"]
-    L --> M["Business Insights"]
+    A --> CORE
+    D --> CORE
+    E --> CORE
 
-    style E fill:#155E75,color:#fff
-    style I fill:#6D28D9,color:#fff
-    style M fill:#14532D,color:#fff
+    CORE --> I
+    CORE --> J
+    I --> K
+    J --> K
+    K --> L --> M
+
+    style CORE fill:#5B21B6,stroke:#C4B5FD,stroke-width:4px,color:#FFFFFF
+    style E fill:#164E63,color:#FFFFFF
+    style M fill:#065F46,color:#FFFFFF
 ```
 
-**Financial Intelligence**
+### Financial Capabilities
 
-- Track business expenses.
-- Calculate profit using transaction and expense records.
-- Monitor customer outstanding balances.
-- Analyze repayment activity.
-- Perform budget checks.
-- Surface actionable business insights.
+- Customer credit tracking.
+- Repayment monitoring.
+- Outstanding balance calculation.
+- Credit anomaly checks.
+- Business expense tracking.
+- Profit calculations.
+- Budget checks.
+- Financial insights.
 
 ---
 
-## 🔄 09. Offline-First Synchronization
+## ✦ 09. OFFLINE-FIRST INTELLIGENCE
 
-Business operations should remain resilient even when internet connectivity is unreliable.
+### Business Continuity Without Connectivity.
 
 ```mermaid
-flowchart TD
-    A["User Creates Business Entry"]
-    B{"Internet Available?"}
-    C["Send to Server"]
-    D["Queue Locally"]
-    E["Connectivity Restored"]
-    F["Process Queued Entries"]
-    G["Idempotency Validation"]
-    H{"Already Processed?"}
-    I["Execute Transaction"]
-    J["Mark as Synchronized"]
-    K["Skip Duplicate"]
-    L["Update Sync Status"]
+flowchart TB
+    A["BUSINESS ACTION"]
+    B["LOCAL QUEUE"]
 
-    A --> B
-    B -->|Yes| C
-    B -->|No| D
-    D --> E --> F --> G --> H
-    C --> G
-    H -->|No| I --> J --> L
-    H -->|Yes| K --> L
+    CORE(["✦ VYAPARVANI<br/>Intelligent Sync Engine"])
 
-    style D fill:#B45309,color:#fff
-    style G fill:#6D28D9,color:#fff
-    style J fill:#047857,color:#fff
+    C{"CONNECTIVITY"}
+    D["SYNC REQUEST"]
+    E["IDEMPOTENCY CHECK"]
+    F{"DUPLICATE?"}
+    G["DATABASE COMMIT"]
+    H["SKIP DUPLICATE"]
+    I(["SYNC COMPLETE"])
+
+    A --> B --> CORE --> C
+    C -->|ONLINE| D --> E --> F
+    C -->|OFFLINE| B
+    F -->|NO| G --> I
+    F -->|YES| H --> I
+
+    style CORE fill:#5B21B6,stroke:#C4B5FD,stroke-width:4px,color:#FFFFFF
+    style G fill:#065F46,color:#FFFFFF
+    style I fill:#134E4A,color:#FFFFFF
 ```
 
 ### Reliability Features
 
-- Offline queuing for supported sales, Udhar entries and expenses.
-- Synchronization when connectivity returns.
-- Idempotency checks to prevent duplicate processing.
-- Persistent database storage.
-- Transaction-oriented business rules.
+- Offline queuing for supported business entries.
+- Sales, Udhar and expense synchronization.
+- Connectivity-aware processing.
+- Idempotency validation.
+- Duplicate prevention.
+- Persistent SQLite storage.
 
 ---
 
-## 🏪 10. Multi-Business Intelligence
+## ✦ 10. MULTI-BUSINESS INTELLIGENCE
 
-VyaparVani includes three pre-seeded demo businesses to demonstrate different operational environments.
+VyaparVani includes three pre-seeded demo business environments.
 
-| Demo Business | Business Category | Example Operations |
+| Business | Category | Example Operations |
 |---|---|---|
 | Sharma Kirana & General Store | Retail | Sales, stock and Udhar |
 | KalaKriti Ethnic Boutique | Fashion | Product sales and customer management |
 | Annapurna Spice Kitchen | Food Business | Sales, expenses and inventory |
 
-Custom business onboarding is also supported.
+**Custom Business Onboarding:** Users can also create their own business workspace.
 
 ---
 
-## 🖼️ 11. Application Gallery — 20 Screenshots
+## ✦ 11. APPLICATION GALLERY
 
-A visual walkthrough of the VyaparVani ecosystem.
+### Explore the VyaparVani Experience
 
-> Upload your screenshots to `docs/screenshots/` using the filenames below. The gallery will automatically display them after the files are committed to GitHub.
+A visual walkthrough of the platform, interfaces, AI capabilities and business intelligence modules.
+
+**Upload your 20 screenshots into `docs/screenshots/` using the exact filenames below.**
 
 ### 01 — Product Experience
 
@@ -476,34 +514,38 @@ A visual walkthrough of the VyaparVani ecosystem.
 
 | 19 · Multi-Business Workspace | 20 · Complete Product Experience |
 |---|---|
-| <img src="docs/screenshots/19-multi-business-workspace.png" width="100%" alt="Multi Business Workspace"/> | <img src="docs/screenshots/20-product-experience.png" width="100%" alt="Complete Product Experience"/> |
+| <img src="docs/screenshots/19-multi-business-workspace.png" width="100%" alt="Multi Business Workspace"/> | <img src="docs/screenshots/20-product-experience.png" width="100%" alt="Product Experience"/> |
 
 ---
 
-## ⚙️ 12. Technology Stack
+## ✦ 12. TECHNOLOGY STACK
 
-| Layer | Technologies |
+| Layer | Technology |
 |---|---|
-| Frontend | React, TypeScript, Vite |
-| Backend | Node.js, Express, TypeScript |
+| Frontend | React |
+| Language | TypeScript |
+| Build Tool | Vite |
+| Backend | Node.js |
+| API Framework | Express |
 | Database | SQLite |
 | Voice Recognition | Web Speech API |
 | Speech Output | Text-to-Speech |
-| AI Intelligence | Deterministic Local NLU, Optional Gemini API |
+| AI Intelligence | Local NLU + Optional Gemini API |
 | Testing | Automated Business Logic & Integration Tests |
-| Deployment | Render, Docker, Railway and compatible Node.js hosts |
+| Deployment | Render, Docker and compatible Node.js hosts |
 
 ---
 
-## 🛠️ 13. Getting Started
+## ✦ 13. GETTING STARTED
 
 ### Prerequisites
 
-- Node.js and npm
+- Node.js
+- npm
 - Git
-- Modern browser with Web Speech API support for voice features
+- Modern web browser
 
-### Clone the Repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/Mansi232323/VyaparVani.git
@@ -522,42 +564,48 @@ npm install
 npm run dev
 ```
 
-Open:
+Open your browser:
 
 ```text
 http://localhost:3000
 ```
 
-Select **Enter Live Demo Workspace** to explore the application.
+Click **Enter Live Demo Workspace** to explore the application.
 
 ### Environment Configuration
 
-VyaparVani supports zero-key startup using deterministic local NLU and SQL tools.
+VyaparVani supports zero-key startup through deterministic local NLU and SQL tools.
 
-For optional Gemini enhancement, configure the environment variable:
+Optional Gemini enhancement can be enabled using:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
 ```
 
-Refer to `.env.example` for the configuration template.
+Refer to `.env.example` for environment configuration.
 
-### Run with Docker
+### Docker Deployment
 
 ```bash
 docker compose up --build
 ```
 
-### Run Tests
+The application is available at:
+
+```text
+http://localhost:3000
+```
+
+### Run Automated Tests
 
 ```bash
 npm test
 ```
 
-The test suite covers:
+### Test Coverage
 
 - Business rules.
-- Split payment validation.
+- Split-payment validation.
 - Credit balance calculations.
 - Inventory reorder calculations.
 - Multilingual voice intent parsing.
@@ -567,97 +615,111 @@ The test suite covers:
 
 ---
 
-## 🚀 14. Deployment
+## ✦ 14. DEPLOYMENT
 
-VyaparVani uses an Express backend and SQLite persistence. Therefore, static-only GitHub Pages hosting cannot provide the complete backend functionality.
+### Production Deployment
 
-### Recommended Deployment
+VyaparVani includes an Express backend and SQLite persistence. A static-only GitHub Pages deployment cannot run the complete backend application.
 
-**Render**
+### Recommended: Render
 
-1. Connect your GitHub repository.
+1. Connect the GitHub repository.
 2. Select the `main` branch.
-3. Set the root directory to `.`.
-4. Build command: `npm install && npm run build`.
-5. Start command: `npm start`.
+3. Set Root Directory to `.`.
+4. Set Build Command:
+
+```bash
+npm install && npm run build
+```
+
+5. Set Start Command:
+
+```bash
+npm start
+```
+
 6. Configure optional environment variables.
+7. Deploy the application.
 
 The repository includes `render.yaml` for deployment configuration.
 
-Other compatible deployment options include Railway, Koyeb, DigitalOcean and Docker-compatible hosting.
+### Other Deployment Options
+
+- Railway
+- Koyeb
+- DigitalOcean
+- Docker-compatible hosting
+- Google Cloud Run
+
+**Production Note:** Configure persistent storage for SQLite and verify the hosting platform's filesystem and database persistence requirements before deployment.
 
 ---
 
-## 🛡️ 15. Data Safety & Reliability
-
-VyaparVani is designed with business-data integrity as a core engineering principle.
+## ✦ 15. SECURITY & DATA RELIABILITY
 
 | Principle | Implementation |
 |---|---|
-| Financial Confirmation | Confirm-before-save workflow |
-| Transaction Validation | Business rule validation |
+| Financial Safety | Confirm-before-save |
+| Business Validation | Rule-based validation |
 | Duplicate Prevention | Idempotent synchronization |
-| Data Persistence | SQLite storage |
-| Business Isolation | Authentication isolation testing |
-| Offline Reliability | Local operation queuing |
-| Optional AI | Zero-key deterministic fallback |
+| Data Persistence | SQLite |
+| Business Isolation | Authentication isolation |
+| Offline Reliability | Local queuing |
+| AI Availability | Deterministic fallback |
 
 ---
 
-## 🗺️ 16. Product Roadmap
+## ✦ 16. PRODUCT ROADMAP
 
-The following are potential future directions, not claims of already implemented functionality.
+Potential future directions:
 
 - [ ] Expanded regional-language coverage.
-- [ ] Advanced business forecasting.
-- [ ] More sophisticated demand prediction.
-- [ ] Expanded supplier intelligence.
-- [ ] Advanced business benchmarking.
-- [ ] Additional communication integrations.
-- [ ] Enhanced analytics and reporting.
-- [ ] More extensive automated testing.
+- [ ] Advanced demand forecasting.
+- [ ] Enhanced business analytics.
+- [ ] Supplier intelligence expansion.
+- [ ] Business benchmarking.
+- [ ] Additional messaging integrations.
+- [ ] Advanced reporting and exports.
+- [ ] Expanded automated testing.
 
 ---
 
-## 🤝 17. Contributing
+## ✦ 17. CONTRIBUTING
 
-Contributions, suggestions, feature requests and bug reports are welcome.
+Contributions, suggestions, bug reports and feature requests are welcome.
 
 1. Fork the repository.
 2. Create a feature branch.
 3. Implement your changes.
-4. Run the relevant tests.
+4. Run relevant tests.
 5. Submit a pull request.
 
 ---
 
-## 👩‍💻 18. Project Creator
+## ✦ 18. PROJECT CREATOR
 
-**Mansi Kushwaha**
+### Mansi Kushwaha
+**Creator & Developer — VyaparVani**
 
-Creator and Developer of VyaparVani.
+VyaparVani is built around a simple belief:
 
-Built around a simple belief:
+> Technology should adapt to people, not force people to adapt to technology.
 
-**Technology should adapt to people, not force people to adapt to technology.**
-
-VyaparVani aims to make intelligent business management more accessible, conversational and practical for India's small-business ecosystem.
+The vision is to make intelligent business management more accessible, conversational and practical for India's small-business ecosystem.
 
 ---
 
-## 📜 19. License
+## ✦ 19. LICENSE
 
-This project is distributed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License.
+
+See [LICENSE](LICENSE) for details.
 
 ---
 
 <p align="center">
-  <h2 align="center">VyaparVani</h2>
-  <h3 align="center">Your Business. Your Voice. Your AI Workforce.</h3>
-  <p align="center">Speak. Manage. Understand. Grow.</p>
-  <p align="center">
-    <a href="https://github.com/Mansi232323/VyaparVani">Explore the Repository</a>
-  </p>
-</p>
-
+  <h2>✦ VYAPARVANI</h2>
+  <h3>Your Business. Your Voice. Your AI Workforce.</h3>
+  <p>Speak Naturally. Operate Intelligently. Grow Confidently.</p>
+  <a href="https://github.com/Mansi232323/VyaparVani">EXPLORE THE PROJECT ON GITHUB</a>
 </p>
