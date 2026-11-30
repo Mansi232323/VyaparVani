@@ -442,9 +442,6 @@ VyaparVani includes three pre-seeded demo business environments to demonstrate d
 
 A visual walkthrough of the platform, interfaces, AI capabilities and business intelligence modules.
 
-> Add your application screenshots to `docs/screenshots/` using the exact filenames listed below.
-
-### Product Experience
 
 ![AI Workspace](Image/AI%20Workspace.png)
 
@@ -485,17 +482,6 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 ![Udhaar Management](Image/Udhaar%20Management.png)
 
 ![Voice Assistant](Image/Voice%20Assistant.png)
-
-### Advanced Business Experience
-
-| Business Analytics | Offline Synchronization |
-|---|---|
-| ![Business Analytics](docs/screenshots/17-business-analytics.png) | ![Offline Synchronization](docs/screenshots/18-offline-synchronization.png) |
-
-| Multi-Business Workspace | Complete Product Experience |
-|---|---|
-| ![Multi Business Workspace](docs/screenshots/19-multi-business-workspace.png) | ![Complete Experience](docs/screenshots/20-complete-product-experience.png) |
-
 ---
 
 ## ✦ TECHNOLOGY STACK
