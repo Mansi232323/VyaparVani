@@ -27,9 +27,8 @@
 ### Explore VyaparVani
 
 
-
 <p align="center">
-  <a href="YOUR_WEB">
+  <a href="https://mansi232323.github.io/VyaparVani/docs/#/app">
     <strong>LIVE WEBSITE →</strong>
   </a>
 </p>
@@ -41,7 +40,7 @@
 </p>
 
 ---
----
+
 
 ## ✦ THE VISION
 
