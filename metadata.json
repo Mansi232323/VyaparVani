@@ -1,0 +1,10 @@
+{
+  "name": "Remix VyaparVani",
+  "description": "India\u0027s Voice-First AI Operating System for Every Small Business. Manage sales, udhaar credit, inventory, finances, and 7 specialized AI agents using natural voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
