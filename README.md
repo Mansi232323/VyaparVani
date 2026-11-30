@@ -445,8 +445,6 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 
 [![AI Workspace](Image/AI%20Workspace.png)](Image/AI%20Workspace.png)
 
-[![Authentication](Image/Authentication%20page.png)](Image/Authentication%20page.png)
-
 [![Billing](Image/Billing.png)](Image/Billing.png)
 
 [![Business Analytics](Image/Business%20Analytics.png)](Image/Business%20Analytics.png)
