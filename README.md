@@ -1,5 +1,4 @@
 
-
 <h1 align="center">✦ VYAPARVANI</h1>
 
 <h3 align="center">Your Business. Your Voice. Your AI Workforce.</h3>
@@ -20,11 +19,9 @@
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License">
 </p>
 
-
-
 ---
 
-##  THE VISION
+## ✦ THE VISION
 
 ### Small Businesses Deserve Technology That Understands Them.
 
@@ -54,7 +51,7 @@ From recording a sale to tracking customer credit, monitoring inventory, calcula
 
 ---
 
-## ✦ 02. PRODUCT OVERVIEW
+## ✦ PRODUCT OVERVIEW
 
 ### One Platform. Complete Business Intelligence.
 
@@ -81,7 +78,7 @@ VyaparVani brings essential business operations together in a single conversatio
 
 ---
 
-## ✦ 03. THE SEVEN AI AGENTS
+## ✦ THE SEVEN AI AGENTS
 
 ### One Central Intelligence. Seven Specialized Agents.
 
@@ -135,7 +132,7 @@ flowchart TB
 
 ---
 
-## ✦ 04. VOICE-TO-ACTION INTELLIGENCE
+## ✦ VOICE-TO-ACTION INTELLIGENCE
 
 ### Speak. Understand. Execute.
 
@@ -179,7 +176,7 @@ A business owner should be able to interact with business operations without nee
 
 ---
 
-## ✦ 05. SYSTEM ARCHITECTURE
+## ✦ SYSTEM ARCHITECTURE
 
 ### A Connected Business Intelligence Ecosystem
 
@@ -243,7 +240,7 @@ flowchart TB
 
 ---
 
-## ✦ 06. SMART SALES & BILLING
+## ✦ SMART SALES & BILLING
 
 ### Every Sale. One Intelligent Workflow.
 
@@ -282,7 +279,7 @@ flowchart TB
 
 ---
 
-## ✦ 07. STOCK INTELLIGENCE
+## ✦ STOCK INTELLIGENCE
 
 ### From Inventory Records to Reorder Insights.
 
@@ -315,7 +312,7 @@ flowchart TB
 
 ---
 
-## ✦ 08. UDHAAR & FINANCIAL INTELLIGENCE
+## ✦ UDHAAR & FINANCIAL INTELLIGENCE
 
 ### Complete Business Financial Visibility.
 
@@ -324,12 +321,14 @@ VyaparVani brings customer credit tracking, repayments, expenses and business pr
 ### Financial Capabilities
 
 **Credit Intelligence**
+
 - Customer credit tracking.
 - Repayment monitoring.
 - Outstanding balance calculation.
 - Credit anomaly checks.
 
 **Financial Intelligence**
+
 - Business expense tracking.
 - Profit calculations.
 - Budget checks.
@@ -358,7 +357,7 @@ flowchart TB
 
 ---
 
-## ✦ 09. OFFLINE-FIRST INTELLIGENCE
+## ✦ OFFLINE-FIRST INTELLIGENCE
 
 ### Business Continuity Without Connectivity.
 
@@ -400,7 +399,7 @@ flowchart TB
 
 ---
 
-## ✦ 10. MULTI-BUSINESS INTELLIGENCE
+## ✦ MULTI-BUSINESS INTELLIGENCE
 
 ### One Platform. Multiple Business Environments.
 
@@ -416,7 +415,7 @@ VyaparVani includes three pre-seeded demo business environments to demonstrate d
 
 ---
 
-## ✦ 11. APPLICATION GALLERY
+## ✦ APPLICATION GALLERY
 
 ### Explore the VyaparVani Experience
 
@@ -424,7 +423,7 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 
 > Add your application screenshots to `docs/screenshots/` using the exact filenames listed below.
 
-### 01 — Product Experience
+### Product Experience
 
 | Platform Overview | Landing Page |
 |---|---|
@@ -434,7 +433,7 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 |---|---|
 | ![Authentication](docs/screenshots/03-authentication.png) | ![Business Onboarding](docs/screenshots/04-business-onboarding.png) |
 
-### 02 — Voice & AI Workforce
+### Voice & AI Workforce
 
 | Main Dashboard | Voice Assistant |
 |---|---|
@@ -444,7 +443,7 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 |---|---|
 | ![AI Workforce](docs/screenshots/07-ai-workforce.png) | ![Business Copilot](docs/screenshots/08-business-copilot.png) |
 
-### 03 — Sales & Customer Management
+### Sales & Customer Management
 
 | Sales Management | Billing & Invoices |
 |---|---|
@@ -454,7 +453,7 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 |---|---|
 | ![Udhaar](docs/screenshots/11-udhaar-management.png) | ![Customer Intelligence](docs/screenshots/12-customer-intelligence.png) |
 
-### 04 — Inventory & Financial Intelligence
+### Inventory & Financial Intelligence
 
 | Inventory Dashboard | Stock Intelligence |
 |---|---|
@@ -464,7 +463,7 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 |---|---|
 | ![Financial Dashboard](docs/screenshots/15-financial-dashboard.png) | ![Expense Management](docs/screenshots/16-expense-management.png) |
 
-### 05 — Advanced Business Experience
+### Advanced Business Experience
 
 | Business Analytics | Offline Synchronization |
 |---|---|
@@ -476,7 +475,7 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 
 ---
 
-## ✦ 12. TECHNOLOGY STACK
+## ✦ TECHNOLOGY STACK
 
 ### Built with Modern Web Technologies
 
@@ -492,11 +491,10 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 | Speech Output | Text-to-Speech |
 | AI Intelligence | Local NLU + Optional Gemini API |
 | Testing | Automated Business Logic & Integration Tests |
-| Deployment | Render, Docker and compatible Node.js hosts |
 
 ---
 
-## ✦ 13. GETTING STARTED
+## ✦ GETTING STARTED
 
 ### Run VyaparVani Locally
 
@@ -509,26 +507,26 @@ Follow these steps to set up and explore the application on your local machine.
 - Git
 - Modern web browser
 
-### Step 01 — Clone Repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/Mansi232323/VyaparVani.git
 cd VyaparVani
 ```
 
-### Step 02 — Install Dependencies
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Step 03 — Start Development Server
+### Start Development Server
 
 ```bash
 npm run dev
 ```
 
-### Step 04 — Open Application
+### Open Application
 
 Open your browser and visit:
 
@@ -550,7 +548,7 @@ GEMINI_API_KEY=your_api_key_here
 
 Refer to `.env.example` for environment configuration.
 
-### Docker Deployment
+### Run with Docker
 
 ```bash
 docker compose up --build
@@ -581,49 +579,7 @@ npm test
 
 ---
 
-## ✦ 14. DEPLOYMENT
-
-### Production Deployment
-
-VyaparVani includes an Express backend and SQLite persistence.
-
-A static-only GitHub Pages deployment cannot run the complete backend application.
-
-### Recommended: Render
-
-1. Connect the GitHub repository.
-2. Select the main branch.
-3. Set Root Directory to `..` as configured for the project deployment.
-4. Set Build Command:
-
-```bash
-npm install && npm run build
-```
-
-5. Set Start Command:
-
-```bash
-npm start
-```
-
-6. Configure optional environment variables.
-7. Deploy the application.
-
-The repository includes `render.yaml` for deployment configuration.
-
-### Other Deployment Options
-
-- Railway
-- Koyeb
-- DigitalOcean
-- Docker-compatible hosting
-- Google Cloud Run
-
-**Production Note:** Configure persistent storage for SQLite and verify the hosting platform's filesystem and database persistence requirements before deployment.
-
----
-
-## ✦ 15. SECURITY & DATA RELIABILITY
+## ✦ SECURITY & DATA RELIABILITY
 
 ### Designed Around Reliable Business Operations
 
@@ -639,7 +595,7 @@ The repository includes `render.yaml` for deployment configuration.
 
 ---
 
-## ✦ 16. PRODUCT ROADMAP
+## ✦ PRODUCT ROADMAP
 
 ### Building Towards Smarter Business Management
 
@@ -656,7 +612,7 @@ Potential future directions:
 
 ---
 
-## ✦ 17. CONTRIBUTING
+## ✦ CONTRIBUTING
 
 ### Help Improve VyaparVani
 
@@ -672,7 +628,33 @@ To contribute:
 
 ---
 
-## ✦ 18. PROJECT CREATOR
+## ✦ PROJECT LINKS
+
+### Explore VyaparVani
+
+<p align="center">
+  <a href="https://github.com/Mansi232323/VyaparVani">
+    <strong>GitHub Repository</strong>
+  </a>
+</p>
+
+<p align="center">
+  <a href="YOUR_WEBSITE_URL">
+    <strong>LIVE WEBSITE →</strong>
+  </a>
+</p>
+
+<p align="center">
+  <a href="YOUR_YOUTUBE_VIDEO_URL">
+    <strong>WATCH YOUTUBE DEMO →</strong>
+  </a>
+</p>
+
+> Replace `YOUR_WEBSITE_URL` and `YOUR_YOUTUBE_VIDEO_URL` with your actual links.
+
+---
+
+## ✦ PROJECT CREATOR
 
 <h3 align="center">MANSI KUSHWAHA</h3>
 
@@ -688,7 +670,7 @@ The vision is to make intelligent business management more accessible, conversat
 
 ---
 
-## ✦ 19. LICENSE
+## ✦ LICENSE
 
 This project is licensed under the **MIT License**.
 
