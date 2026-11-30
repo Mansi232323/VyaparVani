@@ -89,7 +89,7 @@ export function LandingPage() {
               Your Business. Your Voice. Your AI Workforce.
             </h1>
             <p className="text-base leading-relaxed text-[#9296AD] max-w-xl">
-              Speak naturally in Hindi, Hinglish, English, or regional languages to record udhaar credit, bill split UPI and cash sales, track inventory, and coordinate seven specialist AI agents—with full confirmation before every financial save.
+              Speak naturally in Hindi, Hinglish, English, or regional languages to record udhaar credit, bill split UPI and cash sales, track inventory, and coordinate seven specialist AI agents with full confirmation before every financial save.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
