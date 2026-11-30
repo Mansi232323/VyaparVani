@@ -696,21 +696,6 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
-## ✦ PROJECT RESOURCES
-
-### Explore the Complete Project
-
-Access the project presentation, demonstration video and supporting documentation.
-
-| Resource | Description | Access |
-|---|---|---|
-| 📊 Pitch Deck | Project vision, problem statement, solution and product overview | [View Pitch Deck](YOUR_PITCH_DECK_LINK) |
-| 🎥 Project Explanation Video | Complete project walkthrough and explanation | [Watch Video](YOUR_EXPLANATION_VIDEO_LINK) |
-| 📄 Project PDF | Detailed project documentation | [View PDF](YOUR_PROJECT_PDF_LINK) |
-| 📁 Complete Google Drive Folder | All project resources in one place | [Open Google Drive](https://drive.google.com/drive/folders/14bL5rmvcOTEInh2Aq6h-oRXhFs6WCpMw?usp=sharing) |
-
----
-
 <p align="center">
   <strong>✦ VYAPARVANI</strong>
 </p>
