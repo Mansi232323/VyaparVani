@@ -515,77 +515,6 @@ A visual walkthrough of the platform, interfaces, AI capabilities and business i
 
 ---
 
-## ✦ GETTING STARTED
-
-### Run VyaparVani Locally
-
-Follow these steps to set up and explore the application on your local machine.
-
-### Prerequisites
-
-- Node.js
-- npm
-- Git
-- Modern web browser
-
-### Clone Repository
-
-```bash
-git clone https://github.com/Mansi232323/VyaparVani.git
-cd VyaparVani
-```
-
-### Install Dependencies
-
-```bash
-npm install
-```
-
-### Start Development Server
-
-```bash
-npm run dev
-```
-
-### Open Application
-
-Open your browser and visit:
-
-```text
-http://localhost:3000
-```
-
-Click **Enter Live Demo Workspace** to explore the application.
-
-### Environment Configuration
-
-VyaparVani supports zero-key startup through deterministic local NLU and SQL tools.
-
-Optional Gemini enhancement can be enabled using:
-
-```env
-GEMINI_API_KEY=your_api_key_here
-```
-
-Refer to `.env.example` for environment configuration.
-
-### Run with Docker
-
-```bash
-docker compose up --build
-```
-
-The application is available at:
-
-```text
-http://localhost:3000
-```
-
-### Run Automated Tests
-
-```bash
-npm test
-```
 
 ### Test Coverage
 
@@ -655,9 +584,10 @@ To contribute:
 ## ✦ PROJECT CREATOR
 
 <h3 align="center">MANSI KUSHWAHA</h3>
+<h3 align="center">SHEETAL</h3>
 
 <p align="center">
-  <strong>Creator & Developer — VyaparVani</strong>
+  <strong>Creator & Developer VyaparVani</strong>
 </p>
 
 VyaparVani is built around a simple belief:
