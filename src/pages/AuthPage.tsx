@@ -273,7 +273,7 @@ export function AuthPage() {
               Business Owner &amp; Operator Sign In
             </h1>
             <p className="text-sm text-[#9296AD] leading-relaxed">
-              Every store ledger, voice command, udhaar khata, and AI agent workflow is private to the signed-in business operator. Log in with your owner or staff account—or register your store by voice—to begin.
+              Every store ledger, voice command, udhaar khata, and AI agent workflow is private to the signed-in business operator. Log in with your owner or staff account or register your store by voice to begin.
             </p>
           </div>
 
